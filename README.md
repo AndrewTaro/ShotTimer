@@ -9,3 +9,6 @@ This was originally developed by ancient, who no longer played World of Warships
 2. Unzip the archive, and you should get `gui` and `ForgeBlueprints` folders.
 3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/gui`, etc.
 4. Done!
+
+> [!IMPORTANT]
+> Updating from an older version? Delete `res_mods/gui/unbound2/mods/shot_timer.unbound` first. The file moved to `gui/unbound2/@ttaro/shot_timer.unbound`, and the old one left in place can break the mod.
